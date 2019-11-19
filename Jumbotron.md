@@ -1,4 +1,7 @@
 Aquí vai:
+
+Un rectángulo gris y grandote
+
 ````
 <div class="jumbotron">
       <h1>Recetas da Yaya</h1>
